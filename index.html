@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Mexicano - Auténtica Comida Tradicional</title>
+    <meta name="description" content="Disfruta de la auténtica comida mexicana tradicional. Menú completo de platillos, bebidas y postres. Pide ahora por WhatsApp.">
+    <meta name="keywords" content="comida mexicana, tacos, enchiladas, restaurante mexicano, comida tradicional">
+    <meta property="og:title" content="Sabor Mexicano - Auténtica Comida Tradicional">
+    <meta property="og:description" content="Disfruta de la auténtica comida mexicana tradicional. Menú completo de platillos, bebidas y postres.">
+    <meta property="twitter:title" content="Sabor Mexicano - Auténtica Comida Tradicional">
+    <meta property="twitter:description" content="Disfruta de la auténtica comida mexicana tradicional. Menú completo de platillos, bebidas y postres.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #D63031;
+            --secondary-color: #6F2B8D;
+            --accent-color: #FFC857;
+            --bg-cream: #FFF7ED;
+            --text-dark: #222222;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-6 py-3 rounded-lg font-medium transition-all duration-300;
+        }
+        
+        .btn-primary:hover {
+            @apply bg-[var(--accent-color)] shadow-lg transform -translate-y-1;
+        }
+        
+        .card-hover {
+            @apply transition-all duration-300;
+        }
+        
+        .card-hover:hover {
+            @apply transform -translate-y-2 shadow-2xl;
+        }
+        
+        .navbar-sticky {
+            @apply fixed top-0 left-0 right-0 bg-white shadow-md z-50;
+        }
+    }
+
+    @layer utilities {
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="text/babel" src="components/Navbar.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/MenuCard.js"></script>
+    <script type="text/babel" src="components/MenuSection.js"></script>
+    <script type="text/babel" src="components/Testimonials.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="components/WhatsAppButton.js"></script>
+    <script type="text/babel" src="utils/menuData.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
